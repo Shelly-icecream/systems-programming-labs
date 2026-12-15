@@ -1,0 +1,23 @@
+# Only include experiments 9 through 12 at the repository root.
+/*
+!/.gitignore
+!/dynamic-memory-allocator/
+!/http-access-log-analyzer/
+!/static-http-server/
+!/multithreaded-key-value-server/
+
+# Logs and build outputs
+*.log
+*.o
+*.obj
+*.exe
+*.out
+/http-access-log-analyzer/logread
+/static-http-server/httpserver
+/multithreaded-key-value-server/kvserver
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
